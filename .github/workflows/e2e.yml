@@ -19,7 +19,7 @@ jobs:
           node-version: 22
       - name: Pinned backend versions (test/versions.json)
         run: node test/versions.mjs | tee -a "$GITHUB_ENV"
-      - uses: supabase/setup-cli@v1
+      - uses: supabase/setup-cli@v3
         with:
           version: ${{ env.SUPABASE_CLI_VERSION }} # pinned: resolving "latest" hits the GitHub API rate limit
       - name: Start local Supabase with the fixture migrations
