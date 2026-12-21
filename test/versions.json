@@ -1,8 +1,8 @@
 {
   "//": "Backend versions the tests run against. The weekly Upstream workflow (test/upstream/bump.mjs) updates this file.",
-  "supabase-cli": "3.3.0",
-  "firebase-tools": "15.37.0",
-  "appwrite": "2.7.4",
+  "supabase-cli": "3.7.0",
+  "firebase-tools": "16.0.1",
+  "appwrite": "2.8.1",
   "pocketbase": {
     "version": "0.40.6",
     "sha256": {
